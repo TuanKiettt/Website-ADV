@@ -4,12 +4,14 @@ interface UiState {
   isMobileMenuOpen: boolean;
   activeNavHref: string;
   heroSlideIndex: number;
+  selectedServiceId: string | null;
 }
 
 const initialState: UiState = {
   isMobileMenuOpen: false,
   activeNavHref: "#home",
   heroSlideIndex: 0,
+  selectedServiceId: null,
 };
 
 const TOTAL_HERO_SLIDES = 3;
@@ -35,6 +37,9 @@ const uiSlice = createSlice({
       state.heroSlideIndex =
         (state.heroSlideIndex - 1 + TOTAL_HERO_SLIDES) % TOTAL_HERO_SLIDES;
     },
+    setSelectedServiceId: (state, action: PayloadAction<string | null>) => {
+      state.selectedServiceId = action.payload;
+    },
   },
 });
 
@@ -44,5 +49,6 @@ export const {
   setActiveNavHref,
   nextHeroSlide,
   prevHeroSlide,
+  setSelectedServiceId,
 } = uiSlice.actions;
 export default uiSlice.reducer;
