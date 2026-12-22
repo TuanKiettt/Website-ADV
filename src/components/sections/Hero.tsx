@@ -11,7 +11,7 @@ const Hero = () => {
   const dispatch = useAppDispatch();
   const slideIndex = useAppSelector((state) => state.ui.heroSlideIndex);
   return (
-    <section aria-labelledby="hero-title" className="relative mb-3 min-h-[clamp(36.25rem,60vw,40rem)] overflow-hidden rounded-[1.625rem] border border-[#ff58452a] bg-[#220707] px-(--gutter) pt-(--gutter) pb-24 max-[47.5rem]:min-h-150 max-[47.5rem]:rounded-[1.25rem] max-[47.5rem]:px-[clamp(1.25rem,5vw,1.5rem)]">
+    <section aria-labelledby="hero-title" className="relative min-h-[clamp(36.25rem,60vw,40rem)] overflow-hidden rounded-[1.625rem] border border-[#ff58452a] bg-[#220707] px-(--gutter) pt-(--gutter) pb-24 max-[47.5rem]:min-h-150 max-[47.5rem]:rounded-[1.25rem]">
       <div
         aria-hidden="true"
         className="pointer-events-none absolute inset-y-0 right-0 left-1/4 max-[47.5rem]:top-[35%] max-[47.5rem]:left-0"

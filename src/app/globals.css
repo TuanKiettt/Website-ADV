@@ -6,7 +6,7 @@
   --red: #ff3a35;
   --muted: #c6b7b2;
   --line: #ffffff24;
-  --gutter: clamp(1.5rem, 4.3vw, 4.125rem);
+  --gutter: clamp(1.25rem, 4.3vw, 4.125rem);
 }
 
 html {
@@ -15,7 +15,7 @@ html {
 }
 
 body {
-  background: radial-gradient(ellipse at 95% 9%, #3a0808 0%, transparent 37%), var(--bg);
+  background: radial-gradient(ellipse at 95% 9%, #3a0808 0%, transparent 37%), #100909;
   color: var(--paper);
   font-family: "Helvetica Neue", Arial, sans-serif;
   -webkit-font-smoothing: antialiased;

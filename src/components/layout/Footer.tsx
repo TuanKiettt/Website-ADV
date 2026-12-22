@@ -14,11 +14,11 @@ const Footer = () => {
   return (
     <footer>
       <Container>
-        <div className="grid grid-cols-2 gap-6 px-2 pb-4 pt-7 md:grid-cols-[2fr_1fr_1.2fr] md:gap-[2.1875]  md:px-4 md:pb-6 md:pt-11">
+        <div className="grid grid-cols-2 gap-6 px-2 pb-4 pt-7 md:grid-cols-[2fr_1fr_1.2fr] md:gap-[2.1875rem] md:px-4 md:pb-6 md:pt-11">
           <div className="col-span-2 md:col-span-1">
             <Link
               href="#home"
-              className="inline-block whitespace-nowrap text-[clamp(1.3125rem, 1.6vw, 2.4375rem)] font-bold tracking-[-0.06rem] text-(--paper)"
+              className="inline-block whitespace-nowrap text-[clamp(1.3125rem,1.6vw,2.4375rem)] font-bold tracking-[-0.06rem] text-(--paper)"
             >
               <Image
                 src="/images/adv_digital_logo 1.png"
@@ -46,7 +46,7 @@ const Footer = () => {
                 <li key={item.href}>
                   <Link
                     href={item.href}
-                    className="block text-[0.8125rem] leading-[1.6] text-[#c3aeab] transition-colors hover:text-white"
+                    className="block break-words text-[0.8125rem] leading-[1.6] text-[#c3aeab] transition-colors hover:text-white"
                   >
                     {item.label}
                   </Link>
@@ -63,7 +63,7 @@ const Footer = () => {
               <li>
                 <a
                   href="mailto:info@adv.digital"
-                  className="block text-[0.8125rem] leading-[1.6] text-[#c3aeab] transition-colors hover:text-white"
+                  className="block break-words text-[0.8125rem] leading-[1.6] text-[#c3aeab] transition-colors hover:text-white"
                 >
                   info@adv.digital
                 </a>
@@ -71,7 +71,7 @@ const Footer = () => {
               <li>
                 <a
                   href="tel:+84934593437"
-                  className="block text-[0.8125rem] leading-[1.6] text-[#c3aeab] transition-colors hover:text-white"
+                  className="block break-words text-[0.8125rem] leading-[1.6] text-[#c3aeab] transition-colors hover:text-white"
                 >
                   (+84) 093 4593 437
                 </a>

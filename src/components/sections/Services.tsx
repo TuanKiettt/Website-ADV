@@ -30,55 +30,55 @@ export function Services() {
   return (
     <section
       id="services"
-      className="relative mb-3 overflow-hidden rounded-[1.25rem] border border-[#ff5845]/20 bg-[#180b0a] p-(--gutter) md:rounded-[1.625rem]"
+      className="relative mb-2 min-w-0 overflow-hidden rounded-[1.25rem] border border-[#ff5845]/20 bg-[#180b0a] p-(--gutter) md:rounded-[1.625rem]"
       style={{
         backgroundImage:
           "radial-gradient(ellipse at 85% 0%, #4a0b0a 0%, transparent 55%)",
       }}
     >
       {/* Intro: Badge bên trái, Heading lệch phải */}
-      <div className="mb-6.5 flex flex-col items-start gap-5.75[2.375rem] md:grid md:grid-cols-12 md:gap-x-3">
+      <div className="mb-6.5 flex flex-col items-start gap-[clamp(1.25rem,3vw,2.375rem)] md:grid md:grid-cols-12 md:gap-x-3">
         <div className="inline-flex w-max max-w-full items-center gap-1.75 rounded-full border border-white/25 px-2.75 py-1.5 text-[0.625rem] font-normal tracking-[0.015em] text-[#ebdeda] md:col-span-3">
           <span className="h-1.25 w-1.25 rounded-full bg-(--red)" />
           <span>01 / Our services</span>
         </div>
 
-        <h2 className="self-end text-[clamp(2.875rem,6vw,5.875rem)] font-normal leading-[0.95] tracking-[-0.07em] text-(--paper) md:col-span-7 md:col-start-6 md:self-auto">
+        <h2 className="max-w-full self-end pl-[min(32%,7rem)] text-[clamp(2rem,10vw,3rem)] md:pl-0 md:text-[clamp(2.875rem,6vw,5.875rem)] font-normal leading-[0.95] tracking-[-0.07em] text-(--paper) md:col-span-7 md:col-start-6 md:self-auto">
           What we do
           <span className="text-(--red)">.</span>
           <br />
-          <em className="not-italic text-[#ff5147] md:pl-[13%]">
+          <em className="not-italic text-[#ff5147] inline-block pl-[clamp(0.5rem,4vw,1.5rem)] md:pl-[13%]">
             Real impact.
           </em>
         </h2>
       </div>
 
       {/* Grid 3 thẻ đều nhau trên 1 hàng (desktop) */}
-      <div className="grid grid-cols-1 gap-3 md:grid-cols-3 md:gap-4">
+      <div className="grid grid-cols-1 gap-[clamp(0.5rem,1.2vw,1rem)] lg:grid-cols-3">
         {SERVICES.map((service) => (
           <button
             key={service.id}
             type="button"
             onClick={() => dispatch(setSelectedServiceId(service.id))}
-            className={`group relative flex min-h-66 flex-col items-start rounded-[1.1875rem] p-5 text-left transition-all duration-200 hover:-translate-y-0.75 hover:shadow-[0_0.75rem_1.5625rem_rgba(0,0,0,0.2)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#ff9a91] md:min-h-84 md:p-6 ${CARD_STYLES[service.variant]}`}
+            className={`group relative flex min-h-[clamp(11rem,45vw,14rem)] min-w-0 flex-col items-start rounded-[1.1875rem] p-[clamp(0.625rem,3vw,1.25rem)] text-left transition-all duration-200 hover:-translate-y-0.75 hover:shadow-[0_0.75rem_1.5625rem_rgba(0,0,0,0.2)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#ff9a91] lg:min-h-84 lg:p-6 ${CARD_STYLES[service.variant]}`}
           >
             {/* Mũi tên góc trên phải */}
             <span
               aria-hidden="true"
-              className={`absolute right-4 top-4 grid h-7.75 w-7.75 place-items-center rounded-full transition-transform duration-200 group-hover:scale-105 md:right-5 md:top-5 ${ARROW_STYLES[service.variant]}`}
+              className={`absolute right-3 top-3 grid size-[clamp(1.35rem,3vw,1.9375rem)] place-items-center rounded-full transition-transform duration-200 group-hover:scale-105 lg:right-5 lg:top-5 ${ARROW_STYLES[service.variant]}`}
             >
               <ArrowUpRight className="h-[0.95em] w-[0.95em]" strokeWidth={1.75} />
             </span>
 
-            <span className="mb-3 block text-[0.625rem] tracking-[0.03em] opacity-65">
+            <span className="mb-3 block pr-7 text-[0.625rem] tracking-[0.03em] opacity-65">
               {service.index} /
             </span>
 
-            <h3 className="max-w-[90%] pr-8 text-[clamp(1.5rem,2.4vw,2.25rem)] font-normal leading-[1.02] tracking-[-0.055em]">
+            <h3 className="max-w-full wrap-anywhere text-[clamp(1.125rem,5.4vw,1.5rem)] lg:text-[clamp(1.5rem,2.4vw,2.25rem)] font-normal leading-[1.02] tracking-[-0.055em]">
               {service.shortTitle}
             </h3>
 
-            <p className="mt-6 max-w-[28ch] text-[0.8125rem] leading-[1.4] tracking-[-0.015em] opacity-78">
+            <p className="mt-auto max-w-[28ch] pt-4 text-[clamp(0.6875rem,3vw,0.8125rem)] leading-[1.4] tracking-[-0.015em] opacity-78">
               {service.description}
             </p>
           </button>
