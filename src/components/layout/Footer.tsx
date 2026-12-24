@@ -32,8 +32,7 @@ const Footer = () => {
               ADV Digital Advertisement Media CO., LTD
             </p>
             <p className="mt-2 max-w-[34ch] text-[0.8125rem] leading-[1.6] text-[#c3aeab]">
-              Park 07, Vinhomes Central Park, 208 Nguyen Huu Canh, Ho Chi Minh
-              City
+              P7-12B.15, Floor 12B, Park 07, Vinhomes Central Park, 720A Dien Bien Phu, Thanh My Tay Ward, Ho Chi Minh City, Viet Nam
             </p>
           </div>
 
