@@ -10,14 +10,13 @@ import { setMobileMenuOpen, toggleMobileMenu } from "@/store/slices/uiSlice";
 import { ArrowUpRight, Menu, X } from "lucide-react";
 
 const NAV_ITEMS = [
-  { label: "Home", href: "#home" },
-  { label: "Services", href: "#services" },
-  { label: "Work", href: "#work" },
-  { label: "About us", href: "#about" },
-  { label: "Recruitment", href: "#recruitment" },
-  { label: "Contact", href: "#contact" },
+  { label: "Home", href: "/" },
+  { label: "Services", href: "/#services" },
+  { label: "Work", href: "/#work" },
+  { label: "About us", href: "/#about" },
+  { label: "Recruitment", href: "/recruitment" },
+  { label: "Contact", href: "/#contact" },
 ] as const;
-
 const Navbar = () => {
   const dispatch = useAppDispatch();
   const isOpen = useAppSelector((state) => state.ui.isMobileMenuOpen);

@@ -61,7 +61,7 @@ export function DuoSection() {
         </p>
 
         <Link
-          href="#contact"
+          href="/recruitment"
           className="relative z-10 mt-3 inline-flex items-center gap-2 rounded-full border border-(--paper) bg-(--paper) px-4.5 py-3 text-[0.8125rem] text-[#160909] transition-all duration-200 hover:-translate-y-0.5 hover:border-[#ffb4af] hover:bg-[#ffb4af]"
         >
           <span>Learn more</span>
